@@ -29,7 +29,7 @@ class Solution:
         create Trie, add words to trie, for quick searching
         dfs on adjacent cells while backtracking
         create set data structure for result and visited
-        mark visited after completing backtrack
+        mark visited before exploring, unmark after exploring
         loop through rows and colunns and then call dfs on the board[r][c]
         return result
 
